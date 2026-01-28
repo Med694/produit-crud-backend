@@ -1,0 +1,6 @@
+@CodeFirstApp1_HostAddress = http://localhost:5290
+
+GET {{CodeFirstApp1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
